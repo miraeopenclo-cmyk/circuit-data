@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asof": "2026-12-09 14:30",
+    "asof": "2026-12-10 14:30",
     "source": "KIS Open API (via kis_proxy)",
     "note": "AUM 필드명·옵션OI·단일레버리지 일부코드는 RA 검증 항목"
   },
@@ -10,9 +10,9 @@
       "name": "삼성전자",
       "type": "stock",
       "group": "kr_chip",
-      "market_cap": 1061.1,
-      "adv_value": 3.206,
-      "price": 181500.0,
+      "market_cap": 1096.2,
+      "adv_value": 3.146,
+      "price": 187500.0,
       "index_weight": {
         "KOSPI200": 0.3
       }
@@ -22,9 +22,9 @@
       "name": "SK하이닉스",
       "type": "stock",
       "group": "kr_chip",
-      "market_cap": 872.9,
-      "adv_value": 4.557,
-      "price": 1235000.0,
+      "market_cap": 904.0,
+      "adv_value": 4.457,
+      "price": 1279000.0,
       "index_weight": {
         "KOSPI200": 0.075
       }
@@ -257,58 +257,58 @@
       "holdings": [
         {
           "node_id": "005930",
-          "weight": 0.19210000000000002
+          "weight": 0.1936
         },
         {
           "node_id": "000660",
-          "weight": 0.1841
+          "weight": 0.1861
         },
         {
           "node_id": "042700",
-          "weight": 0.1149
+          "weight": 0.1109
         },
         {
           "node_id": "036930",
-          "weight": 0.0747
+          "weight": 0.0739
         },
         {
           "node_id": "222800",
-          "weight": 0.0425
+          "weight": 0.0424
         },
         {
           "node_id": "403870",
-          "weight": 0.0421
+          "weight": 0.04190000000000001
         },
         {
           "node_id": "058470",
-          "weight": 0.0412
+          "weight": 0.0417
         },
         {
           "node_id": "039030",
-          "weight": 0.038900000000000004
+          "weight": 0.0387
         },
         {
           "node_id": "000990",
-          "weight": 0.037200000000000004
+          "weight": 0.0383
         },
         {
           "node_id": "240810",
-          "weight": 0.0369
-        },
-        {
-          "node_id": "080220",
-          "weight": 0.025699999999999997
+          "weight": 0.0365
         },
         {
           "node_id": "319660",
-          "weight": 0.0254
+          "weight": 0.0255
         },
         {
-          "node_id": "095340",
-          "weight": 0.0187
+          "node_id": "080220",
+          "weight": 0.0253
         },
         {
           "node_id": "440110",
+          "weight": 0.018600000000000002
+        },
+        {
+          "node_id": "095340",
           "weight": 0.0181
         },
         {
@@ -317,27 +317,27 @@
         },
         {
           "node_id": "084370",
-          "weight": 0.0167
+          "weight": 0.0165
         },
         {
           "node_id": "095610",
-          "weight": 0.0163
+          "weight": 0.016399999999999998
         },
         {
           "node_id": "064760",
           "weight": 0.015600000000000001
         },
         {
-          "node_id": "031980",
-          "weight": 0.0147
+          "node_id": "131290",
+          "weight": 0.0154
         },
         {
-          "node_id": "131290",
-          "weight": 0.0141
+          "node_id": "031980",
+          "weight": 0.0146
         },
         {
           "node_id": "131970",
-          "weight": 0.0126
+          "weight": 0.0124
         }
       ]
     },
@@ -352,43 +352,43 @@
       "holdings": [
         {
           "node_id": "000660",
-          "weight": 0.2768
+          "weight": 0.27940000000000004
         },
         {
           "node_id": "005930",
-          "weight": 0.2607
+          "weight": 0.2625
         },
         {
           "node_id": "402340",
-          "weight": 0.2434
+          "weight": 0.2408
         },
         {
           "node_id": "042700",
-          "weight": 0.0537
+          "weight": 0.051699999999999996
         },
         {
           "node_id": "036930",
-          "weight": 0.0437
+          "weight": 0.0432
         },
         {
           "node_id": "007660",
-          "weight": 0.037000000000000005
+          "weight": 0.0374
         },
         {
           "node_id": "058470",
-          "weight": 0.022799999999999997
+          "weight": 0.023
         },
         {
           "node_id": "039030",
-          "weight": 0.0215
+          "weight": 0.021400000000000002
         },
         {
           "node_id": "000990",
-          "weight": 0.0206
+          "weight": 0.021099999999999997
         },
         {
           "node_id": "240810",
-          "weight": 0.0197
+          "weight": 0.0195
         }
       ]
     },
